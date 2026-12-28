@@ -47,7 +47,7 @@ The Tello firmware accepts a native `curve` command only when the circular arc t
 
 ## Run
 
-Building requires Go 1.22, a C compiler, and the graphics libraries required by Fyne.
+Building requires Go 1.25 or newer, a C compiler, and the graphics libraries required by Fyne.
 
 On Debian/Ubuntu:
 
